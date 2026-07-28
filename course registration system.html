@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Course Registration System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:450px;
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#333;
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-top:12px;
+    margin-bottom:5px;
+    font-weight:bold;
+    color:#444;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:none;
+    border-color:#4facfe;
+}
+
+.radio-group{
+    margin-top:5px;
+}
+
+.radio-group input{
+    width:auto;
+    margin-right:5px;
+    margin-left:10px;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    background:#007bff;
+    color:white;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0056b3;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+    <h2>Course Registration System</h2>
+
+    <form>
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="studentid">Student ID</label>
+        <input type="text" id="studentid" placeholder="Enter Student ID" required>
+
+        <label for="department">Department</label>
+        <select id="department" required>
+            <option value="">-- Select Department --</option>
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>Electronics</option>
+            <option>Mechanical</option>
+            <option>Civil</option>
+        </select>
+
+        <label for="course">Course</label>
+        <select id="course" required>
+            <option value="">-- Select Course --</option>
+            <option>Web Development</option>
+            <option>Database Management</option>
+            <option>Data Structures</option>
+            <option>Artificial Intelligence</option>
+            <option>Machine Learning</option>
+        </select>
+
+        <label>Semester</label>
+        <div class="radio-group">
+            <input type="radio" name="semester" value="1" required> I
+            <input type="radio" name="semester" value="2"> II
+            <input type="radio" name="semester" value="3"> III
+            <input type="radio" name="semester" value="4"> IV
+        </div>
+
+        <label>Mode of Study</label>
+        <div class="radio-group">
+            <input type="radio" name="mode" value="Online" required> Online
+            <input type="radio" name="mode" value="Offline"> Offline
+        </div>
+
+        <label for="notes">Additional Notes</label>
+        <textarea id="notes" rows="4" placeholder="Enter any comments..."></textarea>
+
+        <button type="submit">Register</button>
+
+    </form>
+</div>
+
+</body>
+</html>
